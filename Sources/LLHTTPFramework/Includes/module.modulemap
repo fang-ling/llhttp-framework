@@ -1,0 +1,7 @@
+module LLHTTPFramework {
+  umbrella header "LLHTTPFramework/LLHTTPFramework.h"
+
+  header "llhttp.h"
+
+  export *
+}
